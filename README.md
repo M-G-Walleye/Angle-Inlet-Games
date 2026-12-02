@@ -1,8 +1,19 @@
-# Angle-Inlet-Games
-Here's a few games brought to you from the mind of a Walleye using the power of Magnesium to compel him.
-<br>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Angle Inlet Games</title>
+  <style>
+  </style>
+</head>
+<body>
+<h1><b>Angle Inlet Games</b></h1>
+  <hr>
+<main>
+<p>Here's a few games brought to you from the mind of a Walleye using the power of Magnesium to compel him.</p>
+  <hr>
 <span id='urmom'>Ur mom</span>
-
+</main>
 <script>
   let unit = 1;
   document.querySelector('#urmom').onclick = function(){
@@ -19,3 +30,5 @@ Here's a few games brought to you from the mind of a Walleye using the power of 
     return document.getElementById('urmom').textContent = text;
   }
 </script>
+</body>
+</html>
